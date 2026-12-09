@@ -45,5 +45,11 @@
     "@types/react-dom": "^16.9.8",
     "@types/react-leaflet": "^2.5.1",
     "@types/react-router-dom": "^5.1.5"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
+  },
+  "resolutions": {
+    "websocket-driver": "0.8.3"
   }
 }
